@@ -3,7 +3,7 @@
 
 package:
   name: r-mc2d
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 953f15a9fc9b4970f7b5f966934166769b4fa7382065d9fef79b0f23671d9fb3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
